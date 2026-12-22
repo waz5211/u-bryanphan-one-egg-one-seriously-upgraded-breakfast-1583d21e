@@ -1,7 +1,8 @@
 # Lacy Chili-Crisp Egg
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff5c39)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
-[![make.fun competition](https://img.shields.io/badge/competition-One%20Egg%2C%20One%20Seriously%20Upgraded%20Breakfast-blue)](https://make.fun/c/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+[![make.fun · u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+[![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/waz5211/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/rank.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+[![reward](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/waz5211/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/reward.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
 
 An entry for the [make.fun](https://make.fun) bounty
 [One Egg, One Seriously Upgraded Breakfast](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e).
